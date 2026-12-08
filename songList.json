@@ -1,0 +1,802 @@
+[
+  {
+    "id": 1,
+    "anime": "Castlevania: Order of Ecclesia",
+    "name": "\"An Empty Tome\" by  Michiru Yamane",
+    "video": null,
+    "youtube": "https://youtu.be/UImoQhzaOJk?si=z5GASc5fVxTcdwu8",
+    "mp3": null
+  },
+  {
+    "id": 2,
+    "anime": "Needy Girl Overdose",
+    "name": "\"Angel Star Tour Song\" by Aiobahn",
+    "video": null,
+    "youtube": "https://youtu.be/RTjDbgiJFqk?si=rBZW2euaozANMqxw",
+    "mp3": null
+  },
+  {
+    "id": 3,
+    "anime": "Kingdom Hearts 1.5 HD Remix",
+    "name": "\"Arabian Dream\" by Yoko Shimomura",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=5irIgL-YJ8E&pp=ygUcYXJhYmlhbiBkcmVhbSBraW5nZG9tIGhlYXJ0cw%3D%3D",
+    "mp3": null
+  },
+  {
+    "id": 4,
+    "anime": "Sonic R",
+    "name": "\"Back in Time\" by Richard Jacques",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=GYzJZkLi7A8&pp=ygUMYmFjayBpbiB0aW1l",
+    "mp3": null
+  },
+  {
+    "id": 5,
+    "anime": "Pokémon Emerald",
+    "name": "\"Battle! (Frontier Brain)\" by Go Ichinose",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=U730ft9yESk",
+    "mp3": null
+  },
+  {
+    "id": 6,
+    "anime": "Honkai: Star Rail",
+    "name": "\"Binge\" by Jing.W (HOYO-MiX)",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=keiYQXZ6y0Q",
+    "mp3": null
+  },
+  {
+    "id": 7,
+    "anime": "Danganronpa: Trigger Happy Havoc",
+    "name": "\"Box 15\" by Masafumi Takada",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=QlP9vcvhSs0",
+    "mp3": null
+  },
+  {
+    "id": 8,
+    "anime": "Super Mario Oddysey",
+    "name": "\"Break Free (Lead the Way)\" by Naoto Kubo, Kate Davis",
+    "video": null,
+    "youtube": "https://youtu.be/DNXTxZVZ4UQ",
+    "mp3": null
+  },
+  {
+    "id": 9,
+    "anime": "Blue Archive",
+    "name": "\"Burning Love\" by Mitsukiyo",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=oVBIn3N85Xc",
+    "mp3": null
+  },
+  {
+    "id": 10,
+    "anime": "Rhythm Thief & the Emperor's Treasure",
+    "name": "\"Cheering Marie\" by Tomoya Ohtani, Tahirih Schultz",
+    "video": null,
+    "youtube": "https://youtu.be/dHrzRTTM4II?list=LL",
+    "mp3": null
+  },
+  {
+    "id": 11,
+    "anime": "Hollow Knight: Silksong",
+    "name": "\"Choral Chambers\" by Christopher Larkin",
+    "video": null,
+    "youtube": "https://youtu.be/FTicXQYw2ts?si=NpzXeRfz5rL3tmPL",
+    "mp3": null
+  },
+  {
+    "id": 12,
+    "anime": "BRAZILIAN DRUG DEALER 3",
+    "name": "\"COPALOCO\" by Djalma Joe, Joeveno, DJ DENGUE",
+    "video": null,
+    "youtube": "https://youtu.be/dqHjSZLkSco?si=5jWqemAu0CTSNt9t",
+    "mp3": null
+  },
+  {
+    "id": 13,
+    "anime": "Puyo Puyo! 15th Anniversary (Wii)",
+    "name": "\"Darkness Descends Upon Primp!\" by Hideki Abe",
+    "video": null,
+    "youtube": "https://youtu.be/I5_TsUccbaE?si=ajfHRO0OeY77WQL3",
+    "mp3": null
+  },
+  {
+    "id": 14,
+    "anime": "Fire Emblem: Fortune's Weave",
+    "name": "\"Daughter of Kunlun\" by Takeru Kanazaki et al.",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=0FjDQx4DshI",
+    "mp3": null
+  },
+  {
+    "id": 15,
+    "anime": "Girls' Frontline 2: Exilium",
+    "name": "\"Der Dämonenkönig des Schlachtfelds\" by Polyblue",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=R81b34tc8uA",
+    "mp3": null
+  },
+  {
+    "id": 16,
+    "anime": "The Elder Scrolls V: Skyrim",
+    "name": "\"Dragonborn\" by Jeremy Soule",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=813-3iL5OsE",
+    "mp3": null
+  },
+  {
+    "id": 17,
+    "anime": "NiGHTS into Dreams...",
+    "name": "\"Dreams Dreams\" by Akira Sasaki, Curtis King Jr., Dana Calitri",
+    "video": null,
+    "youtube": "https://youtu.be/Biw2V00-FNo?is=4g9LqaQFYH9nu-5m",
+    "mp3": null
+  },
+  {
+    "id": 18,
+    "anime": "Guilty Gear Strive",
+    "name": "\"Drift (Happy Chaos Theme)\" by Naoki Hashimoto",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=fMrpVDYZCbU",
+    "mp3": null
+  },
+  {
+    "id": 19,
+    "anime": "Super Smash Bros.",
+    "name": "\"Duel Zone\" by Hirokazu Ando",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=YWKUiCBPwbA",
+    "mp3": null
+  },
+  {
+    "id": 20,
+    "anime": "Mewgenics!",
+    "name": "\"Eatin' Rats\" by  Matthias Bossi y Jon Evans",
+    "video": null,
+    "youtube": "https://youtu.be/4vXArJnemSA?si=pa8LVv1m4JIgKsro",
+    "mp3": null
+  },
+  {
+    "id": 21,
+    "anime": "Pokémon Gold/Silver/Crystal",
+    "name": "\"Ecruteak City\" by Junichi Masuda",
+    "video": null,
+    "youtube": "https://youtu.be/4MNAktk9ei8?si=ccy_i7AKtPorkjLq",
+    "mp3": null
+  },
+  {
+    "id": 22,
+    "anime": "Pokémon Black/White",
+    "name": "\"Entralink\" by Shota Kageyama",
+    "video": null,
+    "youtube": "https://youtu.be/Cqj_4TcSRmw?si=uWkucFUP_CeSv8Cf",
+    "mp3": null
+  },
+  {
+    "id": 23,
+    "anime": "Honkai: Star Rail",
+    "name": "\"Ex Nihilo\" by Jing.W (HOYO-MiX)",
+    "video": null,
+    "youtube": "https://youtu.be/C8DuPjxUaAk?list=RDC8DuPjxUaAk",
+    "mp3": null
+  },
+  {
+    "id": 24,
+    "anime": "Pro Evolution Soccer 6",
+    "name": "\"Existence\" by  Sota Fujimori",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=Fosj0Z_4onw",
+    "mp3": null
+  },
+  {
+    "id": 25,
+    "anime": "Hotline Miami 2: Wrong Number",
+    "name": "\"Fahkeet\" by Light Club",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=G_FbS9_W9e8&pp=ygUHZmFoa2VldA%3D%3D",
+    "mp3": null
+  },
+  {
+    "id": 26,
+    "anime": "The Legend of Zelda: The Wind Waker",
+    "name": "\"Fairy' Spring\" by Koji Kondo et al.",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=Ki_BuwLnnes",
+    "mp3": null
+  },
+  {
+    "id": 27,
+    "anime": "The Legend of Heroes: Trails in the Sky SC",
+    "name": "\"Fateful Confrontation\" by Falcom Sound Team jdk",
+    "video": null,
+    "youtube": "https://youtu.be/ostWUGtk6lU?si=RPqXMfI3SWBXwkkH",
+    "mp3": null
+  },
+  {
+    "id": 28,
+    "anime": "Sega Bass Fishing",
+    "name": "\"Feel the Heat\" by Makoto Iida, Sachio Ogawa",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=7hElxoVVcq8",
+    "mp3": null
+  },
+  {
+    "id": 29,
+    "anime": "Trauma Center: Second Opinion",
+    "name": "\"Final Operation\" by Shoji Meguro",
+    "video": null,
+    "youtube": "https://youtu.be/mhSl07XsfmI?si=fYdl_yAEghzlevs2",
+    "mp3": null
+  },
+  {
+    "id": 30,
+    "anime": "Plants vs. Zombies 2",
+    "name": "\"Final Wave - Big Wave Beach\" by Peter McConnell",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=Rb-ay_GaFak",
+    "mp3": null
+  },
+  {
+    "id": 31,
+    "anime": "Grand Theft Auto VI",
+    "name": "\"Flower In A Hurricane\" by Justice",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=5dPwBWvmcbQ",
+    "mp3": null
+  },
+  {
+    "id": 32,
+    "anime": "Deltarune",
+    "name": "\"Flower Man\" by Toby Fox ft. Camellia",
+    "video": null,
+    "youtube": "https://youtu.be/GWf9_qSrnOM?si=hqu4bCl0fB70Y03G",
+    "mp3": null
+  },
+  {
+    "id": 33,
+    "anime": "Bayonetta",
+    "name": "\"Fly Me To The Moon\" by Bart Howard",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=EV6E13xODyA",
+    "mp3": null
+  },
+  {
+    "id": 34,
+    "anime": "UNDER NIGHT IN-BIRTH II Sys:Celes",
+    "name": "\"Forceful Step (Mika Theme) - UNI2 Mix\" by Masaru \"Raito\" Kuba",
+    "video": null,
+    "youtube": "https://youtu.be/YcreqnPoRA4?si=ZL7DxSGl4dVBY4LO",
+    "mp3": null
+  },
+  {
+    "id": 35,
+    "anime": "Parappa The Rapper",
+    "name": "\"Funny Love\" by Masaya Matsuura",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=WEvSLIEs0RM",
+    "mp3": null
+  },
+  {
+    "id": 36,
+    "anime": "Persona 5 Royal",
+    "name": "\"Gentle Madman\" by Shoji Meguro",
+    "video": null,
+    "youtube": "https://youtu.be/kexqSlkVTf0?list=RDkexqSlkVTf0",
+    "mp3": null
+  },
+  {
+    "id": 37,
+    "anime": "Ghost Trick",
+    "name": "\"GHOST TRICK (Arranged)\" by Yasumasa Kitagawa",
+    "video": null,
+    "youtube": "https://youtu.be/rtYaGJdwgjI?si=su5r5GVe8gi8ZVSS",
+    "mp3": null
+  },
+  {
+    "id": 38,
+    "anime": "Pokemon Heart Gold/Soul Silver",
+    "name": "\"Goldenrod Game Corner\" by Shota Kageyama",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=Jb6Kwd8KWNg",
+    "mp3": null
+  },
+  {
+    "id": 39,
+    "anime": "Fantasy Maiden Wars - DREAM OF THE STRAY DREAMER -",
+    "name": "\"Harmful Mystery\" by Ibiza",
+    "video": null,
+    "youtube": "https://youtu.be/QR5N_9KjhsQ?si=4zKVKhO4wzhWcab-",
+    "mp3": null
+  },
+  {
+    "id": 40,
+    "anime": "Splatoon Raiders",
+    "name": "\"Hideout song Frye clean\" by Shu Tamura",
+    "video": null,
+    "youtube": "https://youtu.be/iXa93T8VDwEvideo",
+    "mp3": null
+  },
+  {
+    "id": 41,
+    "anime": "Hotline Miami",
+    "name": "\"Hydrogen\" by M.O.O.N.",
+    "video": null,
+    "youtube": "https://youtu.be/84q83skr_tk?si=sMQpzxUux3Y8SNv2",
+    "mp3": null
+  },
+  {
+    "id": 42,
+    "anime": "Rhythm Heaven Fever",
+    "name": "\"I Love You, My One and Only (ENG Version)\" by Tsunku, Annette Marie Cotrill, Aimee Blackschleger",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=W3ZJL_4KpdE",
+    "mp3": null
+  },
+  {
+    "id": 43,
+    "anime": "Zombie Tsunami",
+    "name": "\"In Game\" by Nicolas Signat",
+    "video": null,
+    "youtube": "https://youtu.be/numdhp5JCbk?si=foLUjcbDAXh6htLs",
+    "mp3": null
+  },
+  {
+    "id": 44,
+    "anime": "OMORI",
+    "name": "\"It means everything\" by Pedro Silva",
+    "video": null,
+    "youtube": "https://youtu.be/8wKWwUzgCE8?si=DWi3cJEF3E9M1Wnu",
+    "mp3": null
+  },
+  {
+    "id": 45,
+    "anime": "Witch on the Holy Night",
+    "name": "\"Kenran/Finality\" by Hideyuki Fukasawa",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=Kp3MLBMKJb8",
+    "mp3": null
+  },
+  {
+    "id": 46,
+    "anime": "Persona 5",
+    "name": "\"Last Surprise\" by Shoji Meguro & Lyn",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=ZNGqBDRJgvo",
+    "mp3": null
+  },
+  {
+    "id": 47,
+    "anime": "Uma Musume: Pretty Derby",
+    "name": "\"Legend Changer\" by Tomoyo Takayanagi, Minami Takahashi, Rika Kinugawa, Azusa Tadokoro, Ayaka Fukuhara, Hitomi Ohwada, Yurina Amami, Hinaki Yano, Fairouz Ai, Nao Toyama, Sayaka Kikuchi, Haruka Sato, Yoko Hikasa, Yu Serizawa, Kaori Ishihara, Junwich Mogy",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=Kpf2mmyzuMM",
+    "mp3": null
+  },
+  {
+    "id": 48,
+    "anime": "Mario & Luigi: Superstar Saga",
+    "name": "\"Let's Go!\" by Yoko Shimomura",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=Rr70dLy5yKg",
+    "mp3": null
+  },
+  {
+    "id": 49,
+    "anime": "Minecraft",
+    "name": "\"Living Mice\" by C418",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=5_ZN3SNCiTg",
+    "mp3": null
+  },
+  {
+    "id": 50,
+    "anime": "Dragon Ball Z: Budokai Tenkaichi 2",
+    "name": "\"Lonesome Wind\" by Arima Takanori",
+    "video": null,
+    "youtube": "https://youtu.be/FFvuWfzLRG8?si=DV2SFEjrwEM-_r8x",
+    "mp3": null
+  },
+  {
+    "id": 51,
+    "anime": "Pokemon Legends: Z-A",
+    "name": "\"Lumiose City\" by Shota Kageyama, Junichi Masuda",
+    "video": null,
+    "youtube": "https://youtu.be/-kYLgHLEdbs",
+    "mp3": null
+  },
+  {
+    "id": 52,
+    "anime": "Mad Rat Dead",
+    "name": "\"Mad Rat, Die\" by Camellia",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=xZ3zTzglIlc",
+    "mp3": null
+  },
+  {
+    "id": 53,
+    "anime": "Metal Gear Solid",
+    "name": "\"Main Theme\" by Tappi Iwase",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=zqqq8uqSDnk",
+    "mp3": null
+  },
+  {
+    "id": 54,
+    "anime": "LIVE A LIVE HD-2D Remake",
+    "name": "\"Megalomania \" by Yoko Shimomura",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=uUO_YftTXwI",
+    "mp3": null
+  },
+  {
+    "id": 55,
+    "anime": "Ori and the Will of the Wisps",
+    "name": "\"Mora the Spider\n\" by Gareth Coker",
+    "video": null,
+    "youtube": "https://youtu.be/AVChO2jMQM4?si=L44QooxQ2Q_gJwGQ",
+    "mp3": null
+  },
+  {
+    "id": 56,
+    "anime": "Touhou Hyouibana ~ Antinomy of Common Flowers",
+    "name": "\"Night Falls ~ Evening Star\" by ELEMENTAS",
+    "video": null,
+    "youtube": "https://youtu.be/kLkT9S0Ilhc?list=RDkLkT9S0Ilhc",
+    "mp3": null
+  },
+  {
+    "id": 57,
+    "anime": "Honkai: Star Rail",
+    "name": "\"Night Falls, Everyone, Close Your Eyes\" by Eli.W / 寻笳吟",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=Gp0CuL5Fb2k",
+    "mp3": null
+  },
+  {
+    "id": 58,
+    "anime": "Saki Zenkoku-hen",
+    "name": "\"Online Match Menu\" by Tatsuya Furukawa",
+    "video": null,
+    "youtube": "https://youtu.be/Wt8_TZ5s24M?si=YKa1go8lu5ZnC9Ay",
+    "mp3": null
+  },
+  {
+    "id": 59,
+    "anime": "Sonic Adventure",
+    "name": "\"Open Your Heart\" by Crush 40",
+    "video": null,
+    "youtube": "https://youtu.be/4fo__Sh0nIg?si=beQ8cCwmCmYvObU6",
+    "mp3": null
+  },
+  {
+    "id": 60,
+    "anime": "Z.A.T.O. // I Love the World and Everything In It",
+    "name": "\"Out of Love (Instrumental)\" by SCENE feat. IFCHAN",
+    "video": null,
+    "youtube": "https://youtu.be/J8RacUAaQtI?list=RDJ8RacUAaQtI",
+    "mp3": null
+  },
+  {
+    "id": 61,
+    "anime": "Deltarune",
+    "name": "\"Petal Dance\" by Toby Fox",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=RsAu3BDaAp8",
+    "mp3": null
+  },
+  {
+    "id": 62,
+    "anime": "VVVVVV",
+    "name": "\"Potential For Anything\" by Magnus Pålsson",
+    "video": null,
+    "youtube": "https://youtu.be/Uj8MsbgpjaQ?si=sUqpY8CyJzF0fdxT",
+    "mp3": null
+  },
+  {
+    "id": 63,
+    "anime": "Super Robot Wars OG: The Moon Dwellers",
+    "name": "\"Powerful Eater\" by Daisuke Fujimoto",
+    "video": null,
+    "youtube": "https://youtu.be/TtfNX5NCv7A?is=2mMqJg3WaChdwPsl",
+    "mp3": null
+  },
+  {
+    "id": 64,
+    "anime": "Persona 4 Revival",
+    "name": "\"Prime Time Golden Hour Show\" by Shiori Sasaki",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=MgWXsRQ1cPI",
+    "mp3": null
+  },
+  {
+    "id": 65,
+    "anime": "Magia Record: Mahou Shoujo Madoka☆Magica Gaiden",
+    "name": "\"Promised Blood\" by Kenji Katoh",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=RGDLz7VYkho",
+    "mp3": null
+  },
+  {
+    "id": 66,
+    "anime": "Library of Ruina",
+    "name": "\"Roland\" by Studio EIM",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=ahqO5roTZv8",
+    "mp3": null
+  },
+  {
+    "id": 67,
+    "anime": "Pokémon Black/White",
+    "name": "\"Route 10\" by Shota Kageyama",
+    "video": null,
+    "youtube": "https://youtu.be/465uaHc-r6A?si=Vja-aUMK_Ja9MBd7",
+    "mp3": null
+  },
+  {
+    "id": 68,
+    "anime": "Chrono Cross",
+    "name": "\"Scars of Time\" by Yasunori Mitsuda",
+    "video": null,
+    "youtube": "https://youtu.be/40BZyMdDG4s?si=RHcw9ToQXDqfUllr",
+    "mp3": null
+  },
+  {
+    "id": 69,
+    "anime": "Persona",
+    "name": "\"School days\" by Shoji Meguro /  Yumi Kawamura",
+    "video": null,
+    "youtube": "https://youtu.be/hrcuIHp4rH0?si=DnVbfojuRi4kovjC",
+    "mp3": null
+  },
+  {
+    "id": 70,
+    "anime": "Lufia II: Rise of the Sinistrals",
+    "name": "\"Sinistral Battle\" by Yasunori Shiono",
+    "video": null,
+    "youtube": "https://youtu.be/RBnYGYa6l3M?si=UJTZKmyHefsm9gwO",
+    "mp3": null
+  },
+  {
+    "id": 71,
+    "anime": "Five Nights At Freddy's Pizzeria Simulator",
+    "name": "\"Smashing Windshields\" by Leon Riskin",
+    "video": null,
+    "youtube": "https://youtu.be/fPfIzXyfvt8?si=ZESTMHjvIX7usg9t",
+    "mp3": null
+  },
+  {
+    "id": 72,
+    "anime": "Atelier Shallie: Alchemists of the Dusk Sea",
+    "name": "\"Soaring Clouds, Drifting Haze\" by Hayato Asano",
+    "video": null,
+    "youtube": "https://youtu.be/LmpmnLjIa6w?si=6b8nDS-z6VNivlTo",
+    "mp3": null
+  },
+  {
+    "id": 73,
+    "anime": "The Legend of Heroes: Trails from Zero",
+    "name": "\"Someday, for sure\" by Falcom Sound Team jdk",
+    "video": null,
+    "youtube": "https://youtu.be/rOmT6BUk9ig?is=41TyNbScSDtwMUmt",
+    "mp3": null
+  },
+  {
+    "id": 74,
+    "anime": "Yo-Kai Watch 2",
+    "name": "\"Somewhere Really Dodgy\" by Kenichiro Saigo",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=2B-HibM3FpM",
+    "mp3": null
+  },
+  {
+    "id": 75,
+    "anime": "Octopath Traveler II",
+    "name": "\"Song of Hope\" by Yasunori Nishiki/Kaon Kokudo",
+    "video": null,
+    "youtube": "https://youtu.be/ojMRV3kEVpg?list=RDojMRV3kEVpg",
+    "mp3": null
+  },
+  {
+    "id": 76,
+    "anime": "Super Mario Galaxy 2",
+    "name": "\"Starship Mario 3\" by Koji Kondo",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=XVlmKBjoEco",
+    "mp3": null
+  },
+  {
+    "id": 77,
+    "anime": "FNaF World",
+    "name": "\"Stone Cold\" by Leon Riskin",
+    "video": null,
+    "youtube": "https://youtu.be/MtesmNuUDiU?list=RDMtesmNuUDiU",
+    "mp3": null
+  },
+  {
+    "id": 78,
+    "anime": "The King of Fighters' 96",
+    "name": "\"Stormy Saxophone 2\" by SNK Sound Team",
+    "video": null,
+    "youtube": "https://youtu.be/fV-fMLFOyR0?si=W4KeWOUPBm_9fyXI",
+    "mp3": null
+  },
+  {
+    "id": 79,
+    "anime": "Namco X Capcom",
+    "name": "\"Subarashiki Shin Sekai\" by Flair",
+    "video": null,
+    "youtube": "https://youtu.be/vtGmFFbc2-k?is=kWEbxk8PR57C5H32",
+    "mp3": null
+  },
+  {
+    "id": 80,
+    "anime": "Dragon Ball Z: Budokai Tenkaichi 3",
+    "name": "\"Super Survivor\" by Hironobu Kageyama",
+    "video": null,
+    "youtube": "https://youtu.be/jBjtStafoS4?is=03H1ha8FAHKa9QFf",
+    "mp3": null
+  },
+  {
+    "id": 81,
+    "anime": ".hack//G.U. Vol.1 Rebirth",
+    "name": "\"Terror of Death\" by Chikayo Fukuda",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=lG47XOiNlKQ",
+    "mp3": null
+  },
+  {
+    "id": 82,
+    "anime": "God of War: Ragnarok",
+    "name": "\"The All-Father\" by Bear McCreary",
+    "video": null,
+    "youtube": "https://youtu.be/sg9xSEyvLow",
+    "mp3": null
+  },
+  {
+    "id": 83,
+    "anime": "Pizza Tower",
+    "name": "\"The Death that I Deservioli\" by Mr. Sauceman",
+    "video": null,
+    "youtube": "https://youtu.be/uvAPiELt_Oo?si=P3wg0UXzYwCul1vQ",
+    "mp3": null
+  },
+  {
+    "id": 84,
+    "anime": "Momotaro Dentetsu: Showa, Heisei, Reiwa mo Teiban!",
+    "name": "\"The Devil's Destroyer\" by Hyadain",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=Nq4zCVBn9RY",
+    "mp3": null
+  },
+  {
+    "id": 85,
+    "anime": "Mario & Luigi: Dream Team",
+    "name": "\"The Final Antasma Battle\" by Yoko Shimomura",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=Xakq6NwiwIA",
+    "mp3": null
+  },
+  {
+    "id": 86,
+    "anime": "Gitaroo Man",
+    "name": "\"The Legendary Theme\" by Tomohiro Harada",
+    "video": null,
+    "youtube": "https://youtu.be/W__p0gCBSZI?si=7vJBfaR-qUSDQU0i",
+    "mp3": null
+  },
+  {
+    "id": 87,
+    "anime": "Slay the Princess",
+    "name": "\"The Princess and The Dragon\" by Brandon Boone",
+    "video": null,
+    "youtube": "https://youtu.be/8mTr38Cdddw?si=nMoHs-UUTHKKndNq",
+    "mp3": null
+  },
+  {
+    "id": 88,
+    "anime": "Resident Evil CODE:Veronica",
+    "name": "\"The Theme of Alexia Type I\" by Takeshi Miura et al.",
+    "video": null,
+    "youtube": "https://youtu.be/38n-YEMaRGg?si=03Ja7gTsLfMvwLfB",
+    "mp3": null
+  },
+  {
+    "id": 89,
+    "anime": "OCTOPATH TRAVELER II",
+    "name": "\"Those Who Deny the Dawn\" by Yasunori Nishiki",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=7DnjUMvZPWI",
+    "mp3": null
+  },
+  {
+    "id": 90,
+    "anime": "Pokémon Mystery Dungeon: Explorers of Sky",
+    "name": "\"Through the Sea of Time\" by Arata Liyoshi et al.",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=WKLBhjeN27o",
+    "mp3": null
+  },
+  {
+    "id": 91,
+    "anime": "Honkai Star Rail",
+    "name": "\"Timeline\" by Yifan Lin (HOYOMIX)",
+    "video": null,
+    "youtube": "https://youtu.be/tsYiXYMSQmE?si=rsxsxmH5VmH374qj",
+    "mp3": null
+  },
+  {
+    "id": 92,
+    "anime": "Xenoblade Chronicles 3",
+    "name": "\"Ultimate Enemy\" by Yutaka Kunigo",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=anz_7JrFgV4",
+    "mp3": null
+  },
+  {
+    "id": 93,
+    "anime": "HATSUNE MIKU: COLORFUL STAGE!",
+    "name": "\"Unbearable Pain\" by Yutaka Hayashi",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=Gp0CuL5Fb2k",
+    "mp3": null
+  },
+  {
+    "id": 94,
+    "anime": "Mother 3",
+    "name": "\"Unfounded Revenge\" by Shogo Sakai",
+    "video": null,
+    "youtube": "https://youtu.be/_nQa6YY5W8c?si=acO5UW2rPoeA3Bel",
+    "mp3": null
+  },
+  {
+    "id": 95,
+    "anime": "Clair Obscur: Expedition 33",
+    "name": "\"Visages - Portrait Imparfait\" by Lorien Testard",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=dffRUOBNGB8",
+    "mp3": null
+  },
+  {
+    "id": 96,
+    "anime": "Umamusume: Pretty Derby",
+    "name": "\"VOLTAGE\" by VOLTAGE",
+    "video": null,
+    "youtube": "https://youtu.be/ff8cVl9JBLM?list=RDff8cVl9JBLM",
+    "mp3": null
+  },
+  {
+    "id": 97,
+    "anime": "Yo-Kai Watch Blasters",
+    "name": "\"Vs. Captain Thunder\" by Kenichiro Saigo",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=ervIviNdLEE",
+    "mp3": null
+  },
+  {
+    "id": 98,
+    "anime": "Blue Prince",
+    "name": "\"Westwardly Winds\" by Bart Knol & Erik van Geer",
+    "video": null,
+    "youtube": "https://youtu.be/GOXryhnBCkY?si=Nc9UsCJZpgjUneE-",
+    "mp3": null
+  },
+  {
+    "id": 99,
+    "anime": "Teamfight Tactics",
+    "name": "\"With all my heart\" by Chase Jackson",
+    "video": null,
+    "youtube": "https://youtu.be/EcfC7PdOXFE",
+    "mp3": null
+  },
+  {
+    "id": 100,
+    "anime": "Super Mario Galaxy 2",
+    "name": "\"World 3\" by Mahito Yokota",
+    "video": null,
+    "youtube": "https://www.youtube.com/watch?v=TWJqVOyfwvs",
+    "mp3": null
+  }
+]
